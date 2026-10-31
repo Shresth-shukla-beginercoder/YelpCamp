@@ -70,15 +70,6 @@ Actively developed and maintained.
 - **Reviews & ratings**: Five-star ratings and written reviews on every campground.
 - **Docker for local development**: The app runs in a container and connects to an existing local PostgreSQL container. Docker is for local use only — production stays on Vercel (see below).
 
----
-
-## Screenshots
-
-| Campground Gallery & Reviews | Explore Destinations |
-| :---: | :---: |
-| <img src="public/image/1791288749496-mundesh.jpg" width="450" alt="Campground view"> | <img src="public/image/1791643576926-fab1547ab4ae19c7fa4521df011cd7b3.jpg" width="450" alt="Campground gallery"> |
-
----
 
 ## Technology Stack
 
