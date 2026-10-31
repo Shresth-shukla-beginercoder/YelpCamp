@@ -1,0 +1,23 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: yelpcamp-app
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3000}:3000"
+    env_file:
+      - .env
+    environment:
+      - PORT=3000
+      - NODE_ENV=production
+      # Connects to your existing 'postgres-db' container (mapped to host port 5433)
+      # Uses host.docker.internal so your container seamlessly talks to your existing postgres-db
+      - DB_HOST=${DOCKER_DB_HOST:-host.docker.internal}
+      - DB_PORT=${DB_PORT:-5433}
+      - DB_USER=${DB_USER:-postgres}
+      - DB_PASSWORD=${DB_PASSWORD:-postgres}
+      - DB_NAME=${DB_NAME:-Yelpcamp_project}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

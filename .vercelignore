@@ -1,0 +1,8 @@
+# Ignore Docker configurations in Vercel serverless builds
+.dockerignore
+Dockerfile
+docker-compose.yml
+.env.example
+
+# Ignore local test files
+tests/
